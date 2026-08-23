@@ -26,8 +26,24 @@ public class SecurityConfig {
                         management.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
                 .authorizeHttpRequests(authorize ->
                         authorize
+                                // Public endpoints
+                                .requestMatchers("/auth/**").permitAll()
+                                .requestMatchers("/api/auth/**").permitAll()
+                                .requestMatchers("/api/public/**").permitAll()
+                                .requestMatchers("/temp/**").permitAll()
+                                .requestMatchers("/debug/**").permitAll()
+
+                                // ✅ FIX: Allow both ADMIN and MANAGER for products and categories
+                                .requestMatchers("/api/products/**").hasAnyRole("STORE_ADMIN", "STORE_MANAGER")
+                                .requestMatchers("/api/categories/**").hasAnyRole("STORE_ADMIN", "STORE_MANAGER")
+
+                                // Super Admin endpoints
+                                .requestMatchers("/api/super-admin/**").hasRole("ADMIN")
+
+                                // All other API endpoints require authentication
                                 .requestMatchers("/api/**").authenticated()
-                                .requestMatchers("/api/super-admin/**").hasRole("Admin")
+
+                                // All other requests are permitted
                                 .anyRequest().permitAll()
                 )
                 .addFilterBefore(new JwtValidator(), BasicAuthenticationFilter.class)
@@ -55,6 +71,4 @@ public class SecurityConfig {
             return cfg;
         };
     }
-
-
 }

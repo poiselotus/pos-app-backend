@@ -3,6 +3,7 @@ package com.sproject.configuration;
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.Jwts;
 import io.jsonwebtoken.security.Keys;
+import com.sproject.modal.User;
 import org.springframework.security.core.Authentication;
 import org.springframework.security.core.GrantedAuthority;
 import org.springframework.stereotype.Service;
@@ -16,7 +17,6 @@ import java.util.Set;
 @Service
 public class JwtProvider {
 
-    // Make sure JWT_SECRET is at least 256 bits (32+ characters)
     private static final SecretKey key = Keys.hmacShaKeyFor(
             JwtConstant.JWT_SECRET.getBytes()
     );
@@ -30,6 +30,22 @@ public class JwtProvider {
                 .expiration(new Date(new Date().getTime() + 86400000)) // 24 hours
                 .claim("email", authentication.getName())
                 .claim("authorities", roles)
+                .signWith(key)
+                .compact();
+    }
+
+    // ✅ Optional: Generate token directly from User object
+    public String generateTokenFromUser(User user) {
+        String role = user.getRole().name(); // Gets "ROLE_STORE_ADMIN"
+
+        System.out.println("Generating token for user: " + user.getEmail());
+        System.out.println("Role: " + role);
+
+        return Jwts.builder()
+                .issuedAt(new Date())
+                .expiration(new Date(new Date().getTime() + 86400000))
+                .claim("email", user.getEmail())
+                .claim("authorities", role)
                 .signWith(key)
                 .compact();
     }

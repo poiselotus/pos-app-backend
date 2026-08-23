@@ -4,7 +4,100 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fffc9cc9-0760-425e-b700-887c91b030fd" name="Changes" comment="" />
+    <list default="true" id="fffc9cc9-0760-425e-b700-887c91b030fd" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/controller/AuthController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/controller/BranchController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/controller/CategoryController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/controller/CustomerController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/controller/EmployeeController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/controller/InventoryController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/controller/OrderController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/controller/ProductController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/controller/RefundController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/controller/ShiftReportController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/controller/StoreController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/controller/UserController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/domain/OrderStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/domain/PaymentType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/domain/StoreStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/exceptions/UserException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/mapper/BranchMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/mapper/CategoryMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/mapper/InventoryMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/mapper/OrderItemMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/mapper/OrderMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/mapper/ProductMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/mapper/RefundMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/mapper/ShiftReportMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/mapper/StoreMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/mapper/UserMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/modal/Branch.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/modal/Category.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/modal/Customer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/modal/Inventory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/modal/Order.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/modal/OrderItem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/modal/PaymentSummary.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/modal/Product.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/modal/Refund.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/modal/ShiftReport.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/modal/Store.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/modal/StoreContact.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/payload/dto/BranchDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/payload/dto/CategoryDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/payload/dto/InventoryDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/payload/dto/OrderDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/payload/dto/OrderItemDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/payload/dto/ProductDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/payload/dto/RefundDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/payload/dto/ShiftReportDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/payload/dto/StoreDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/payload/dto/UserDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/payload/response/ApiResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/payload/response/AuthResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/repository/BranchRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/repository/CategoryRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/repository/CustomerRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/repository/InventoryRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/repository/OrderItemRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/repository/OrderRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/repository/ProductRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/repository/RefundRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/repository/ShiftReportRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/repository/StoreRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/service/AuthService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/service/BranchService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/service/CategoryService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/service/CustomerService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/service/EmployeeService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/service/InventoryService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/service/OrderService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/service/ProductService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/service/RefundService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/service/ShiftReportService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/service/StoreService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/service/UserService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/service/impl/AuthServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/service/impl/BranchServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/service/impl/CategoryServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/service/impl/CustomerServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/service/impl/EmployeeServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/service/impl/InventoryServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/service/impl/OrderServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/service/impl/ProductServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/service/impl/RefundServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/service/impl/ShiftReportServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/service/impl/StoreServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/service/impl/UserServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/configuration/JwtProvider.java" beforeDir="false" afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/configuration/JwtProvider.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/configuration/JwtValidator.java" beforeDir="false" afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/configuration/JwtValidator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/configuration/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/configuration/SecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/domain/UserRole.java" beforeDir="false" afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/domain/UserRole.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/modal/User.java" beforeDir="false" afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/modal/User.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/repository/UserRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/pos-system/src/main/java/com/sproject/repository/UserRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pos-system/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/pos-system/src/main/resources/application.yaml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -13,10 +106,10 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Class" />
         <option value="AnnotationType" />
-        <option value="Enum" />
         <option value="Interface" />
+        <option value="Enum" />
+        <option value="Class" />
       </list>
     </option>
   </component>
@@ -27,35 +120,40 @@
   &quot;associatedIndex&quot;: 8
 }</component>
   <component name="ProjectId" id="3GovrSfoffOP6caqcMIkrjNEwgn" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.PosSystemApplication.executor": "Run",
-    "Maven.pos-system [clean].executor": "Run",
-    "Maven.pos-system [compile].executor": "Run",
-    "Maven.pos-system [install].executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "git-widget-placeholder": "master",
-    "ignore.virus.scanning.warn.message": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/MASTER/Desktop/java full stack/pos",
-    "project.structure.last.edited": "Project",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.0",
-    "settings.editor.selected.configurable": "reference.projectsettings.compiler.annotationProcessors"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.PosSystemApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.pos-system [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.pos-system [compile].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.pos-system [install].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/MASTER/Desktop/java full stack/pos&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.projectsettings.compiler.annotationProcessors&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CreateClassDialog.RecentsKey">
-      <recent name="com.sproject.repository" />
-      <recent name="com.sproject.domain" />
       <recent name="com.sproject.modal" />
-      <recent name="com.sproject.configuration" />
+      <recent name="com.sproject.domain" />
+      <recent name="com.sproject.payload.dto" />
+      <recent name="com.sproject.repository" />
+      <recent name="com.sproject.mapper" />
     </key>
   </component>
   <component name="RunManager">
